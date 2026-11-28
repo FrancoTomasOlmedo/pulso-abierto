@@ -1,0 +1,36 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Configuracion local del entorno. Se versiona .env.example como plantilla:
+# todo lo que empieza con VITE_ termina dentro del bundle, asi que no es el
+# lugar para secretos, pero el valor efectivo de cada ambiente es local.
+.env
+.env.local
+.env.*.local
+
+# Evidencia de las entregas anteriores y los informes en PDF: material del
+# curso, no codigo fuente del proyecto.
+/capturas/
+*.pdf
