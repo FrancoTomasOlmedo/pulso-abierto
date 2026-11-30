@@ -14,7 +14,7 @@ no se agregaron funcionalidades: se preparó la versión productiva y se public�
 Trabajo práctico de la materia Programación Web — Actividad 4.
 Franco Tomás Olmedo.
 
-**Aplicación publicada:** _(se completa al final de esta guía)_
+**Aplicación publicada:** <https://pulso-abierto-xi.vercel.app>
 
 ## Tecnologías principales
 
@@ -169,3 +169,20 @@ atajó un error real en el camino: el primer intento reexportaba el tipo con
 archivo, y `tipos.ts` lo necesitaba más abajo. Después revisé la aplicación en
 el navegador: el selector sigue ofreciendo las tres monedas con sus textos y el
 detalle muestra las tres cotizaciones con el mismo formato de antes.
+
+## Verificación final
+
+- **Pruebas ejecutadas:** `npm test`, once casos en tres archivos, todos en verde.
+- **Build generado correctamente:** `npm run build` compila sin errores; antes pasó
+  `npm run lint` sin advertencias.
+- **Preview comprobado:** `npm run preview` en `http://localhost:4173`. Se consultaron
+  precios, se navegó al detalle, se recargó una ruta de detalle directa y los favoritos
+  se conservaron. Consola sin mensajes.
+- **Despliegue realizado:** <https://pulso-abierto-xi.vercel.app>, desde la rama `main`
+  del repositorio. Sobre la versión publicada se comprobaron la carga inicial, la
+  consulta a la API —una sola solicitud a `api.coingecko.com/api/v3/simple/price`—, la
+  navegación al detalle, la recarga directa de `/criptomonedas/ethereum`, los favoritos
+  después de recargar, el formulario con un caso inválido y uno válido, y el listado a
+  390, 600 y 900 píxeles de ancho (una, dos y tres columnas, sin desbordes). La consola
+  del sitio publicado no registró mensajes.
+- **Fecha de verificación:** 30 de noviembre de 2026.
